@@ -51,12 +51,10 @@ int main() {
 
 
 
-
 ## Output:
-<img width="1825" height="597" alt="image" src="https://github.com/user-attachments/assets/95513e86-df37-4861-ac34-177033582e46" />
-
+<img width="1917" height="657" alt="image" src="https://github.com/user-attachments/assets/0100e755-2cfc-4be4-b287-b302d54ec5e3" />
 
 
 ## Result:
-  The program is executed successfully
+The program is executed successfully
 
